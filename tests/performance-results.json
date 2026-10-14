@@ -1,0 +1,207 @@
+{
+  "date": "2026-10-14",
+  "method": "Three fresh Chromium mobile contexts, 390×844 DPR3, cache disabled, simulated 1.6 Mbps / 150 ms RTT / 4× CPU. Loopback origin. PerformanceObserver LCP and cumulative non-input layout shifts; not Lighthouse or field data.",
+  "runs": [
+    {
+      "lcp": 1632,
+      "cls": 0,
+      "hero": "http://127.0.0.1:4173/assets/images/final/hero-1200.webp",
+      "resources": [
+        {
+          "file": "cormorant-500.woff2",
+          "bytes": 18376,
+          "duration": 617.3999999761581
+        },
+        {
+          "file": "dm-sans-400.woff2",
+          "bytes": 13276,
+          "duration": 507.89999997615814
+        },
+        {
+          "file": "style.css",
+          "bytes": 28732,
+          "duration": 722.4000000357628
+        },
+        {
+          "file": "services.js",
+          "bytes": 7556,
+          "duration": 365.80000001192093
+        },
+        {
+          "file": "script.js",
+          "bytes": 15246,
+          "duration": 611.6999999880791
+        },
+        {
+          "file": "hero-1200.webp",
+          "bytes": 41688,
+          "duration": 782.1999999880791
+        },
+        {
+          "file": "dm-sans-600.woff2",
+          "bytes": 13332,
+          "duration": 351.80000001192093
+        },
+        {
+          "file": "dm-sans-500.woff2",
+          "bytes": 13504,
+          "duration": 351.39999997615814
+        },
+        {
+          "file": "cormorant-italic.woff2",
+          "bytes": 18992,
+          "duration": 382.80000001192093
+        },
+        {
+          "file": "hair-1200.webp",
+          "bytes": 94072,
+          "duration": 709.1000000238419
+        },
+        {
+          "file": "cormorant-600.woff2",
+          "bytes": 18544,
+          "duration": 344.60000002384186
+        },
+        {
+          "file": "favicon.svg",
+          "bytes": 526,
+          "duration": 174.80000001192093
+        }
+      ]
+    },
+    {
+      "lcp": 1456,
+      "cls": 0,
+      "hero": "http://127.0.0.1:4173/assets/images/final/hero-1200.webp",
+      "resources": [
+        {
+          "file": "cormorant-500.woff2",
+          "bytes": 18376,
+          "duration": 590
+        },
+        {
+          "file": "dm-sans-400.woff2",
+          "bytes": 13276,
+          "duration": 479.19999998807907
+        },
+        {
+          "file": "style.css",
+          "bytes": 28732,
+          "duration": 710.7000000476837
+        },
+        {
+          "file": "services.js",
+          "bytes": 7556,
+          "duration": 355.60000002384186
+        },
+        {
+          "file": "script.js",
+          "bytes": 15246,
+          "duration": 601.3999999761581
+        },
+        {
+          "file": "hero-1200.webp",
+          "bytes": 41688,
+          "duration": 771.3999999761581
+        },
+        {
+          "file": "dm-sans-600.woff2",
+          "bytes": 13332,
+          "duration": 339.30000001192093
+        },
+        {
+          "file": "dm-sans-500.woff2",
+          "bytes": 13504,
+          "duration": 354.80000001192093
+        },
+        {
+          "file": "cormorant-italic.woff2",
+          "bytes": 18992,
+          "duration": 394.5
+        },
+        {
+          "file": "hair-1200.webp",
+          "bytes": 94072,
+          "duration": 702.8000000119209
+        },
+        {
+          "file": "cormorant-600.woff2",
+          "bytes": 18544,
+          "duration": 332.19999998807907
+        },
+        {
+          "file": "favicon.svg",
+          "bytes": 526,
+          "duration": 175.89999997615814
+        }
+      ]
+    },
+    {
+      "lcp": 1264,
+      "cls": 0,
+      "hero": "http://127.0.0.1:4173/assets/images/final/hero-1200.webp",
+      "resources": [
+        {
+          "file": "cormorant-500.woff2",
+          "bytes": 18376,
+          "duration": 611.3000000119209
+        },
+        {
+          "file": "dm-sans-400.woff2",
+          "bytes": 13276,
+          "duration": 486.10000002384186
+        },
+        {
+          "file": "style.css",
+          "bytes": 28732,
+          "duration": 716.6999999880791
+        },
+        {
+          "file": "services.js",
+          "bytes": 7556,
+          "duration": 378.0999999642372
+        },
+        {
+          "file": "script.js",
+          "bytes": 15246,
+          "duration": 623.9000000357628
+        },
+        {
+          "file": "hero-1200.webp",
+          "bytes": 41688,
+          "duration": 778.6999999880791
+        },
+        {
+          "file": "dm-sans-600.woff2",
+          "bytes": 13332,
+          "duration": 328.80000001192093
+        },
+        {
+          "file": "dm-sans-500.woff2",
+          "bytes": 13504,
+          "duration": 343.39999997615814
+        },
+        {
+          "file": "cormorant-italic.woff2",
+          "bytes": 18992,
+          "duration": 405.5
+        },
+        {
+          "file": "hair-1200.webp",
+          "bytes": 94072,
+          "duration": 750.6999999880791
+        },
+        {
+          "file": "cormorant-600.woff2",
+          "bytes": 18544,
+          "duration": 340
+        },
+        {
+          "file": "favicon.svg",
+          "bytes": 526,
+          "duration": 176.69999998807907
+        }
+      ]
+    }
+  ]
+}

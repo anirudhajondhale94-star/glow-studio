@@ -1,0 +1,59 @@
+[
+  {
+    "file": "cormorant-500.woff2",
+    "axes": {
+      "wght": 500
+    },
+    "rupeeInSource": true,
+    "rupeeInOutput": true,
+    "bytes": 18076
+  },
+  {
+    "file": "cormorant-600.woff2",
+    "axes": {
+      "wght": 600
+    },
+    "rupeeInSource": true,
+    "rupeeInOutput": true,
+    "bytes": 18244
+  },
+  {
+    "file": "cormorant-italic.woff2",
+    "axes": {
+      "wght": 500
+    },
+    "rupeeInSource": true,
+    "rupeeInOutput": true,
+    "bytes": 18692
+  },
+  {
+    "file": "dm-sans-400.woff2",
+    "axes": {
+      "wght": 400,
+      "opsz": 18
+    },
+    "rupeeInSource": true,
+    "rupeeInOutput": true,
+    "bytes": 12976
+  },
+  {
+    "file": "dm-sans-500.woff2",
+    "axes": {
+      "wght": 500,
+      "opsz": 18
+    },
+    "rupeeInSource": true,
+    "rupeeInOutput": true,
+    "bytes": 13204
+  },
+  {
+    "file": "dm-sans-600.woff2",
+    "axes": {
+      "wght": 600,
+      "opsz": 18
+    },
+    "rupeeInSource": true,
+    "rupeeInOutput": true,
+    "bytes": 13032
+  }
+]

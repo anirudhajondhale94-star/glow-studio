@@ -1,0 +1,30 @@
+{
+  "date": "2026-10-14",
+  "mobileSizes": {
+    "body": 17,
+    ".hero .intro": 18,
+    ".button": 16,
+    ".service-row h4": 18,
+    ".service-row p": 16,
+    ".service-price": 18,
+    ".field label": 16,
+    "#customer-name": 16,
+    ".booking-note": 14,
+    ".photo-label": 14,
+    "h1": 55.77
+  },
+  "passed": [
+    "same-day elapsed time rejection",
+    "time expires on open page and draft clears",
+    "IST midnight with New York browser timezone",
+    "mobile close remains visible while form scrolls",
+    "all main booking buttons and 34 service preselection",
+    "gallery next/previous/arrows/wrap/loading/error recovery",
+    "reduced viewport form and close",
+    "tablet captures",
+    "no-JavaScript menu fallback"
+  ],
+  "limits": [
+    "Physical phone keyboard not tested; reduced viewport is an approximation"
+  ]
+}

@@ -1,0 +1,310 @@
+[
+  {
+    "slot": "hero",
+    "file": "assets/images/final/hero-480.webp",
+    "width": 480,
+    "height": 570,
+    "bytes": 8844
+  },
+  {
+    "slot": "hero",
+    "file": "assets/images/final/hero-800.webp",
+    "width": 800,
+    "height": 950,
+    "bytes": 20262
+  },
+  {
+    "slot": "hero",
+    "file": "assets/images/final/hero-1200.webp",
+    "width": 1200,
+    "height": 1425,
+    "bytes": 41388
+  },
+  {
+    "slot": "hero",
+    "file": "assets/images/final/hero-1600.webp",
+    "width": 1600,
+    "height": 1900,
+    "bytes": 65344
+  },
+  {
+    "slot": "hair",
+    "file": "assets/images/final/hair-480.webp",
+    "width": 480,
+    "height": 578,
+    "bytes": 21090
+  },
+  {
+    "slot": "hair",
+    "file": "assets/images/final/hair-800.webp",
+    "width": 800,
+    "height": 964,
+    "bytes": 50992
+  },
+  {
+    "slot": "hair",
+    "file": "assets/images/final/hair-1200.webp",
+    "width": 1200,
+    "height": 1446,
+    "bytes": 93772
+  },
+  {
+    "slot": "hair",
+    "file": "assets/images/final/hair-1600.webp",
+    "width": 1600,
+    "height": 1928,
+    "bytes": 143424
+  },
+  {
+    "slot": "nails",
+    "file": "assets/images/final/nails-480.webp",
+    "width": 480,
+    "height": 320,
+    "bytes": 8344
+  },
+  {
+    "slot": "nails",
+    "file": "assets/images/final/nails-800.webp",
+    "width": 800,
+    "height": 534,
+    "bytes": 16556
+  },
+  {
+    "slot": "nails",
+    "file": "assets/images/final/nails-1200.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 28858
+  },
+  {
+    "slot": "nails",
+    "file": "assets/images/final/nails-1600.webp",
+    "width": 1600,
+    "height": 1067,
+    "bytes": 44728
+  },
+  {
+    "slot": "skin",
+    "file": "assets/images/final/skin-480.webp",
+    "width": 480,
+    "height": 720,
+    "bytes": 29810
+  },
+  {
+    "slot": "skin",
+    "file": "assets/images/final/skin-800.webp",
+    "width": 800,
+    "height": 1200,
+    "bytes": 89590
+  },
+  {
+    "slot": "skin",
+    "file": "assets/images/final/skin-1200.webp",
+    "width": 1200,
+    "height": 1800,
+    "bytes": 204728
+  },
+  {
+    "slot": "skin",
+    "file": "assets/images/final/skin-1600.webp",
+    "width": 1600,
+    "height": 2400,
+    "bytes": 343938
+  },
+  {
+    "slot": "tools",
+    "file": "assets/images/final/tools-480.webp",
+    "width": 480,
+    "height": 320,
+    "bytes": 12918
+  },
+  {
+    "slot": "tools",
+    "file": "assets/images/final/tools-800.webp",
+    "width": 800,
+    "height": 534,
+    "bytes": 26194
+  },
+  {
+    "slot": "tools",
+    "file": "assets/images/final/tools-1200.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 44174
+  },
+  {
+    "slot": "tools",
+    "file": "assets/images/final/tools-1600.webp",
+    "width": 1600,
+    "height": 1067,
+    "bytes": 67294
+  },
+  {
+    "slot": "interior",
+    "file": "assets/images/final/interior-480.webp",
+    "width": 480,
+    "height": 319,
+    "bytes": 25082
+  },
+  {
+    "slot": "interior",
+    "file": "assets/images/final/interior-800.webp",
+    "width": 800,
+    "height": 533,
+    "bytes": 56170
+  },
+  {
+    "slot": "interior",
+    "file": "assets/images/final/interior-1200.webp",
+    "width": 1200,
+    "height": 799,
+    "bytes": 96526
+  },
+  {
+    "slot": "interior",
+    "file": "assets/images/final/interior-1600.webp",
+    "width": 1600,
+    "height": 1065,
+    "bytes": 143554
+  },
+  {
+    "slot": "occasion",
+    "file": "assets/images/final/occasion-480.webp",
+    "width": 480,
+    "height": 719,
+    "bytes": 45636
+  },
+  {
+    "slot": "occasion",
+    "file": "assets/images/final/occasion-800.webp",
+    "width": 800,
+    "height": 1200,
+    "bytes": 103514
+  },
+  {
+    "slot": "occasion",
+    "file": "assets/images/final/occasion-1200.webp",
+    "width": 1200,
+    "height": 1799,
+    "bytes": 183762
+  },
+  {
+    "slot": "occasion",
+    "file": "assets/images/final/occasion-1600.webp",
+    "width": 1600,
+    "height": 2399,
+    "bytes": 279258
+  },
+  {
+    "slot": "bridal",
+    "file": "assets/images/final/bridal-480.webp",
+    "width": 480,
+    "height": 600,
+    "bytes": 28862
+  },
+  {
+    "slot": "bridal",
+    "file": "assets/images/final/bridal-800.webp",
+    "width": 800,
+    "height": 1000,
+    "bytes": 62042
+  },
+  {
+    "slot": "bridal",
+    "file": "assets/images/final/bridal-1200.webp",
+    "width": 1200,
+    "height": 1500,
+    "bytes": 119710
+  },
+  {
+    "slot": "bridal",
+    "file": "assets/images/final/bridal-1600.webp",
+    "width": 1600,
+    "height": 2000,
+    "bytes": 187870
+  },
+  {
+    "slot": "men",
+    "file": "assets/images/final/men-480.webp",
+    "width": 480,
+    "height": 320,
+    "bytes": 11732
+  },
+  {
+    "slot": "men",
+    "file": "assets/images/final/men-800.webp",
+    "width": 800,
+    "height": 534,
+    "bytes": 28802
+  },
+  {
+    "slot": "men",
+    "file": "assets/images/final/men-1200.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 56106
+  },
+  {
+    "slot": "men",
+    "file": "assets/images/final/men-1600.webp",
+    "width": 1600,
+    "height": 1067,
+    "bytes": 88178
+  },
+  {
+    "slot": "hair-detail",
+    "file": "assets/images/final/hair-detail-480.webp",
+    "width": 480,
+    "height": 992,
+    "bytes": 29208
+  },
+  {
+    "slot": "hair-detail",
+    "file": "assets/images/final/hair-detail-800.webp",
+    "width": 750,
+    "height": 1550,
+    "bytes": 56780
+  },
+  {
+    "slot": "hair-detail",
+    "file": "assets/images/final/hair-detail-1200.webp",
+    "width": 750,
+    "height": 1550,
+    "bytes": 56780
+  },
+  {
+    "slot": "hair-detail",
+    "file": "assets/images/final/hair-detail-1600.webp",
+    "width": 750,
+    "height": 1550,
+    "bytes": 56780
+  },
+  {
+    "slot": "nail-detail",
+    "file": "assets/images/final/nail-detail-480.webp",
+    "width": 480,
+    "height": 297,
+    "bytes": 8464
+  },
+  {
+    "slot": "nail-detail",
+    "file": "assets/images/final/nail-detail-800.webp",
+    "width": 800,
+    "height": 495,
+    "bytes": 16542
+  },
+  {
+    "slot": "nail-detail",
+    "file": "assets/images/final/nail-detail-1200.webp",
+    "width": 1050,
+    "height": 650,
+    "bytes": 26148
+  },
+  {
+    "slot": "nail-detail",
+    "file": "assets/images/final/nail-detail-1600.webp",
+    "width": 1050,
+    "height": 650,
+    "bytes": 26148
+  }
+]

@@ -1,0 +1,165 @@
+{
+  "date": "2026-10-14",
+  "browser": "Chrome / Playwright",
+  "layouts": [
+    {
+      "width": 320,
+      "scroll": 320,
+      "broken": [],
+      "overflows": []
+    },
+    {
+      "width": 360,
+      "scroll": 360,
+      "broken": [],
+      "overflows": []
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "broken": [],
+      "overflows": []
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "broken": [],
+      "overflows": []
+    },
+    {
+      "width": 430,
+      "scroll": 430,
+      "broken": [],
+      "overflows": []
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "broken": [],
+      "overflows": []
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "broken": [],
+      "overflows": []
+    },
+    {
+      "width": 1280,
+      "scroll": 1280,
+      "broken": [],
+      "overflows": []
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "broken": [],
+      "overflows": []
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "broken": [],
+      "overflows": []
+    }
+  ],
+  "typeSizes": {
+    "body": 18,
+    ".hero .intro": 20,
+    ".button": 16,
+    ".service-row h4": 20,
+    ".service-row p": 17,
+    ".service-price": 19,
+    ".service-tabs button": 16,
+    ".photo-label": 14
+  },
+  "contrasts": {
+    "text": [
+      {
+        "selector": "body",
+        "ratio": 13.243725478221723
+      },
+      {
+        "selector": ".hero .intro",
+        "ratio": 13.243725478221723
+      },
+      {
+        "selector": ".eyebrow",
+        "ratio": 5.266813488826876
+      },
+      {
+        "selector": ".service-row p",
+        "ratio": 4.5780650126157045
+      },
+      {
+        "selector": ".service-price",
+        "ratio": 11.511825200789263
+      },
+      {
+        "selector": ".service-book",
+        "ratio": 9.321405563727954
+      },
+      {
+        "selector": ".about-copy>p:not(.eyebrow)",
+        "ratio": 10.723767448164324
+      },
+      {
+        "selector": ".contact-note",
+        "ratio": 5.266813488826876
+      },
+      {
+        "selector": ".demo-details",
+        "ratio": 4.5780650126157045
+      },
+      {
+        "selector": ".privacy-note",
+        "ratio": 5.266813488826876
+      },
+      {
+        "selector": ".button",
+        "ratio": 10.723767448164324
+      }
+    ],
+    "boundaries": [
+      {
+        "selector": "#customer-name",
+        "ratio": 3.6452931319503925
+      },
+      {
+        "selector": ".service-book",
+        "ratio": 3.1685931129920393
+      }
+    ]
+  },
+  "resizeLayouts": [
+    {
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "width": 768,
+      "scroll": 768
+    },
+    {
+      "width": 1440,
+      "scroll": 1440
+    }
+  ],
+  "resizedDialogs": [
+    {
+      "viewport": 320,
+      "scroll": 286,
+      "width": 286
+    },
+    {
+      "viewport": 390,
+      "scroll": 356,
+      "width": 356
+    }
+  ],
+  "errors": []
+}

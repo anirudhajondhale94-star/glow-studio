@@ -1,0 +1,194 @@
+{
+  "date": "2026-10-14",
+  "fontChecks": [
+    {
+      "spec": "500 32px \"Cormorant Garamond\"",
+      "count": 1,
+      "loaded": true
+    },
+    {
+      "spec": "600 32px \"Cormorant Garamond\"",
+      "count": 1,
+      "loaded": true
+    },
+    {
+      "spec": "italic 500 32px \"Cormorant Garamond\"",
+      "count": 1,
+      "loaded": true
+    },
+    {
+      "spec": "400 18px \"DM Sans\"",
+      "count": 1,
+      "loaded": true
+    },
+    {
+      "spec": "500 18px \"DM Sans\"",
+      "count": 1,
+      "loaded": true
+    },
+    {
+      "spec": "600 18px \"DM Sans\"",
+      "count": 1,
+      "loaded": true
+    }
+  ],
+  "states": [
+    {
+      "label": "primary",
+      "textContrast": 10.723767448164324,
+      "boundaryContrast": null,
+      "focusOutline": "rgb(246, 242, 234)",
+      "color": "rgb(246, 242, 234)",
+      "bg": "rgb(32, 60, 50)",
+      "rect": {
+        "width": 249.875,
+        "height": 56
+      }
+    },
+    {
+      "label": "primary hover",
+      "textContrast": 8.317276188665472,
+      "boundaryContrast": null,
+      "focusOutline": "rgb(246, 242, 234)",
+      "color": "rgb(246, 242, 234)",
+      "bg": "rgb(48, 77, 64)",
+      "rect": {
+        "width": 249.875,
+        "height": 56
+      }
+    },
+    {
+      "label": "selected tab focus",
+      "textContrast": 10.723767448164324,
+      "boundaryContrast": null,
+      "focusOutline": "rgb(105, 60, 70)",
+      "color": "rgb(246, 242, 234)",
+      "bg": "rgb(32, 60, 50)",
+      "rect": {
+        "width": 337.53125,
+        "height": 72
+      }
+    },
+    {
+      "label": "unselected tab hover",
+      "textContrast": 11.198394922829138,
+      "boundaryContrast": null,
+      "focusOutline": "rgb(37, 41, 35)",
+      "color": "rgb(37, 41, 35)",
+      "bg": "rgb(220, 226, 215)",
+      "rect": {
+        "width": 337.53125,
+        "height": 72
+      }
+    },
+    {
+      "label": "editorial link hover",
+      "textContrast": 10.723767448164324,
+      "boundaryContrast": null,
+      "focusOutline": "rgb(32, 60, 50)",
+      "color": "rgb(32, 60, 50)",
+      "bg": "rgb(246, 242, 234)",
+      "rect": {
+        "width": 149.21875,
+        "height": 48
+      }
+    },
+    {
+      "label": "invalid control",
+      "textContrast": 13.243725478221723,
+      "boundaryContrast": 8.053115042076824,
+      "focusOutline": "rgb(105, 60, 70)",
+      "color": "rgb(37, 41, 35)",
+      "bg": "rgb(246, 242, 234)",
+      "rect": {
+        "width": 606,
+        "height": 57.5
+      }
+    },
+    {
+      "label": "error",
+      "textContrast": 8.053115042076824,
+      "boundaryContrast": null,
+      "focusOutline": "rgb(105, 60, 70)",
+      "color": "rgb(105, 60, 70)",
+      "bg": "rgb(246, 242, 234)",
+      "rect": {
+        "width": 606,
+        "height": 25.59375
+      }
+    },
+    {
+      "label": "disabled primary",
+      "textContrast": 5.266813488826876,
+      "boundaryContrast": null,
+      "focusOutline": "rgb(246, 242, 234)",
+      "color": "rgb(246, 242, 234)",
+      "bg": "rgb(98, 102, 91)",
+      "rect": {
+        "width": 606,
+        "height": 56
+      }
+    }
+  ],
+  "images": [
+    {
+      "src": "http://127.0.0.1:4173/assets/images/final/hero-800.webp",
+      "declaredRatio": 0.8421052631578947,
+      "actualRatio": 0.8419811320754716
+    },
+    {
+      "src": "http://127.0.0.1:4173/assets/images/final/hair-800.webp",
+      "declaredRatio": 0.8298755186721992,
+      "actualRatio": 0.8301886792452831
+    },
+    {
+      "src": "http://127.0.0.1:4173/assets/images/final/nails-800.webp",
+      "declaredRatio": 1.4981273408239701,
+      "actualRatio": 1.4987834549878345
+    },
+    {
+      "src": "http://127.0.0.1:4173/assets/images/final/skin-480.webp",
+      "declaredRatio": 0.6666666666666666,
+      "actualRatio": 0.6676300578034682
+    },
+    {
+      "src": "http://127.0.0.1:4173/assets/images/final/men-800.webp",
+      "declaredRatio": 1.4981273408239701,
+      "actualRatio": 1.5
+    },
+    {
+      "src": "http://127.0.0.1:4173/assets/images/final/interior-800.webp",
+      "declaredRatio": 1.5009380863039399,
+      "actualRatio": 1.502439024390244
+    },
+    {
+      "src": "http://127.0.0.1:4173/assets/images/final/hair-detail-480.webp",
+      "declaredRatio": 0.4838709677419355,
+      "actualRatio": 0.4834905660377358
+    },
+    {
+      "src": "http://127.0.0.1:4173/assets/images/final/tools-480.webp",
+      "declaredRatio": 1.4981273408239701,
+      "actualRatio": 1.5018315018315018
+    },
+    {
+      "src": "http://127.0.0.1:4173/assets/images/final/occasion-480.webp",
+      "declaredRatio": 0.6666666666666666,
+      "actualRatio": 0.6666666666666666
+    },
+    {
+      "src": "http://127.0.0.1:4173/assets/images/final/men-480.webp",
+      "declaredRatio": 1.4981273408239701,
+      "actualRatio": 1.5018315018315018
+    },
+    {
+      "src": "http://127.0.0.1:4173/assets/images/final/bridal-800.webp",
+      "declaredRatio": 0.8,
+      "actualRatio": 0.8
+    }
+  ],
+  "heights": {
+    "390": 10138,
+    "1440": 7799
+  }
+}

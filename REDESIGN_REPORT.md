@@ -1,0 +1,22 @@
+﻿# Completed redesign — 14 October 2026
+
+The new site interprets the supplied [Gucci Beauty reference](https://www.gucci.com/us/en/st/capsule/beauty-face-makeup) through confident type, photography and proportion. The Glow wordmark, palette and compositions are original; no Gucci campaign assets, logo, monogram, stripes or specific layout were used.
+
+The hero pairs a warm Indian portrait with “Beauty, in your own way.” Its text occupies five columns and photography seven, with a clear gap. Mobile places readable copy and booking actions before a deliberately reframed 280–340 px portrait. The former overlapping cream title strips are removed.
+
+Cormorant Garamond 500/600 and selective italic 500 replace Bodoni Moda. DM Sans 400/500/600 replaces Manrope. Body text is 18 px desktop / 17 px mobile; hero support 20/18; navigation and primary controls 16; service names 20/18, descriptions 17/16 and prices 19/18. Important captions/notes are at least 14 px. All six real font faces and the ₹ glyph were verified. Six subsetted WOFF2 files total 94,224 bytes, with only two immediate fonts preloaded.
+
+The main palette follows the requested semantic colours: warm ivory #F6F2EA, paper #EAE2D6, forest #203C32, charcoal #252923, muted olive #62665B, oxblood #693C46, restrained rose #E5D3CC and sage #DCE2D7. Control boundaries use #7B806F. Brass and decorative separators are not used as essential text or control boundaries.
+
+The page now progresses from hero → compact introduction → complete service menu → concise editorial features → philosophy → four-image gallery → bridal → contact invitation → compact footer. The standalone booking banner and repeated narrative blocks are removed. At 390 px, the final page measures 10,138 px, approximately 19.5% shorter than the supplied 12,600 px audited journey while preserving all service data.
+
+All eight preceding active photographs are replaced, with a ninth photograph added for Indian men's grooming. Twenty-one candidates were reviewed together before final selection. Photography credits identify each source, contributor, license, retrieval date and placement. The new interior is documented by its source as a Nikon D700 photograph; it is labelled interior inspiration. The skin photograph illustrates cleansing rather than asserting an actual treatment result. Gallery detail crops differ from their feature compositions. Lightbox previews use optimized WebP, with previous/next buttons, count, captions, keyboard arrows, loading/error recovery, Escape and focus restoration.
+
+The complete menu remains driven by `js/services.js`: six categories, 34 identical IDs/names/descriptions/prices, consultation-first labels and a help-me-choose option. Mobile shows all six categories in a visible two-column grid, followed by full-width names/descriptions and price/request actions. Roving keyboard tab controls, category links and all service preselection remain functional. A no-JavaScript menu is available.
+
+Appointment requests use a single-column panel with four fields. A separate scrollable form keeps the 48 px close button visible. Safe-area padding and dynamic viewport sizing support reduced screen space. Machine-readable 24-hour option values are converted to a concise customer message with IST. Full-instant validation rejects elapsed same-day times, revalidates on submit and handles clock boundaries. Duplicate submissions, stale drafts, popup blocking, optional copy, input clearing and native focus behaviour are covered by tests. The site does not send messages automatically.
+
+Chrome rendering, responsive/reflow checks, real font loading, component states and interaction suites pass. Screenshots were reviewed for desktop, mobile, tablet, hero, menu, features, philosophy, gallery, bridal, contact/footer and booking states. Local cold-load performance and precise verification limits are recorded in `QA.md`; these are not Lighthouse scores or field performance claims.
+
+The clean review ZIP contains current website files, active responsive assets, credits, font licenses, documentation and JSON evidence. Recovery copies, unused legacy assets, candidate originals, tool dependencies and test screenshots are kept outside deployment. Nothing has been published. Physical phone keyboards, Safari/Firefox and an actual WhatsApp draft handoff remain untested; salon address, hours and live availability remain unverified.
+
